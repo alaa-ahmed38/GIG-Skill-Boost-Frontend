@@ -1,0 +1,254 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+
+body {
+    width: 1440px;
+    margin: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    color: #222;
+    background: #f4f4f6
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+    position: relative;
+    padding-bottom: 18px
+}
+
+/*  */
+
+.sub {
+    width: 620px;
+    margin: 0 auto 50px;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #777
+}
+
+.btn {
+    display: inline-block;
+    background: #ffb30c;
+    color: #222;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 12px 40px;
+    border: 0;
+    border-radius: 4px;
+    text-decoration: none;
+    cursor: pointer
+}
+
+/* Hero */
+.hero {
+    height: 600px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-evenly;
+    padding: 0 180px 0 150px;
+    background: #f4f4f6
+}
+
+.hero-text {
+    width: 520px;
+    align-self: center
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.25;
+    font-weight: 700;
+    margin-bottom: 24px
+}
+
+.hero h1 span {
+    color: #ffb30c
+}
+
+.hero p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #777;
+    margin-bottom: 34px
+}
+
+.hero-img {
+    height: 540px;
+    display: block
+}
+
+/* Services */
+.services {
+    padding: 90px 150px;
+    background: #fff
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px
+}
+
+.card {
+    background: #f9f9fb;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    padding: 40px 30px;
+    text-align: center
+}
+
+.card img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 20px
+}
+
+.card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px
+}
+
+.card p {
+    font-size: 13px;
+    color: #888;
+    line-height: 1.7
+}
+
+/* Portfolio */
+.portfolio {
+    padding: 90px 150px;
+    background: #f4f4f6
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0
+}
+
+.item {
+    position: relative;
+    height: 310px;
+    overflow: hidden
+}
+
+.item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block
+}
+
+.plus {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    color: #222;
+    font-weight: 300
+}
+
+/* Contact */
+.contact {
+    display: flex;
+    gap: 40px;
+    padding: 90px 150px;
+    background: #fff
+}
+
+.form-box,
+.info-box {
+    flex: 1
+}
+
+.form-box h2,
+.info-box h2 {
+    text-align: left;
+    font-size: 24px
+}
+
+.form-box h2::after,
+.info-box h2::after {
+    margin-left: 0
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    color: #777;
+    margin: 18px 0 6px
+}
+
+input,
+textarea {
+    width: 100%;
+    border: 1px solid #e3e3e8;
+    background: #f4f4f6;
+    border-radius: 4px;
+    height: 46px;
+    padding: 0 14px;
+    font-family: inherit
+}
+
+textarea {
+    height: 150px;
+    padding: 14px;
+    resize: none
+}
+
+.form-box .btn {
+    margin-top: 24px
+}
+
+.info-card {
+    background: #f9f9fb;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    padding: 20px 26px;
+    margin-top: 20px
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    padding: 8px 0
+}
+
+.row b {
+    font-weight: 600
+}
+
+.row span {
+    color: #777
+}
+
+/* Logos + footer */
+.logos {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px 150px;
+    background: #fff;
+    border-top: 1px solid #eee
+}
+
+.logos img {
+    height: 90px
+}
+
+footer {
+    text-align: center;
+    padding: 24px;
+    font-size: 13px;
+    color: #888;
+    background: #f4f4f6
+}
