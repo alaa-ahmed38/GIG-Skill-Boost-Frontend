@@ -1,4 +1,4 @@
-# Week 02 – CSS Fundamentals & Responsive Design
+# Week 02 – CSS Fundamentals 
 
 ## Overview
 This week focused on CSS fundamentals and using CSS to style and organize web page layouts.
@@ -10,7 +10,6 @@ This week focused on CSS fundamentals and using CSS to style and organize web pa
 - Flexbox.
 - CSS Grid.
 - Styling HTML Elements.
-- Responsive Design Concepts.
 
 ## Assignment
 
